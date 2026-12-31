@@ -8,7 +8,10 @@ depends:
 
 # Utilities
 - components/eza.bst
+- freedesktop-sdk.bst:components/man-db.bst
 
 # Package management
 - components/zerobrew.bst
+- freedesktop-sdk.bst:components/flatpak.bst
+- freedesktop-sdk.bst:components/flatpak-xdg-utils.bst
 - freedesktop-sdk-extra.bst:components/distrobox.bst
