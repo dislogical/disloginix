@@ -8,6 +8,7 @@ depends:
 
 # Utilities
 - components/eza.bst
+- components/libtree.bst
 - freedesktop-sdk.bst:components/man-db.bst
 
 # Package management
