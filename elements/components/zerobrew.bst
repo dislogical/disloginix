@@ -11,6 +11,7 @@ sources:
   - 'v*+dev'
 - kind: gen_cargo_lock
 - kind: cargo
+  url: "crates:"
 
 variables:
   # TODO: migrate to cargo-install-path when merged

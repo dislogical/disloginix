@@ -8,6 +8,7 @@ sources:
   url: github:GrimmTheShrimp/run0-sudo-shim.git
   track: '*'
 - kind: cargo
+  url: "crates:"
 
 config:
   install-commands:

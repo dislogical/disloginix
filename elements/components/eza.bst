@@ -11,6 +11,7 @@ sources:
   url: github:eza-community/eza.git
   track: 'v*'
 - kind: cargo
+  url: "crates:"
 
 config:
   install-commands:

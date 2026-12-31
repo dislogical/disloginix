@@ -11,6 +11,7 @@ sources:
   url: github:uutils/coreutils.git
   track: '*'
 - kind: cargo
+  url: "crates:"
 
 variables:
   cargo-install-local: --features unix

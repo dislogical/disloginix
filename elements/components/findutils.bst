@@ -8,3 +8,4 @@ sources:
   url: github:uutils/findutils.git
   track: '*'
 - kind: cargo
+  url: "crates:"
