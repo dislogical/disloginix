@@ -9,3 +9,4 @@ depends:
   - components/dash.bst # Shell
   - components/coreutils.bst
   - components/findutils.bst
+  - components/run0-sudo-shim.bst
