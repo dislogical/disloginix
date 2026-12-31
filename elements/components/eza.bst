@@ -6,13 +6,6 @@ build-depends:
 runtime-depends:
 - components/coreutils.bst # Required for proper override
 
-sources:
-- kind: git_repo
-  url: github:eza-community/eza.git
-  track: 'v*'
-- kind: cargo
-  url: "crates:"
-
 config:
   install-commands:
     (>):
@@ -21,5 +14,12 @@ config:
 public:
   bst:
     overlap-whitelist:
-      - |
-        %{bindir}/ls
+    - |
+      %{bindir}/ls
+
+sources:
+- kind: git_repo
+  url: github:eza-community/eza.git
+  track: 'v*'
+- kind: cargo
+  url: "crates:"

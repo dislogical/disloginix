@@ -6,13 +6,6 @@ build-depends:
 runtime-depends:
 - freedesktop-sdk.bst:components/util-linux.bst # Necessary to override util-linux correctly
 
-sources:
-- kind: git_repo
-  url: github:uutils/coreutils.git
-  track: '*'
-- kind: cargo
-  url: "crates:"
-
 variables:
   cargo-install-local: --features unix
 
@@ -24,5 +17,12 @@ config:
 public:
   bst:
     overlap-whitelist:
-      - |
-        %{bindir}/*
+    - |
+      %{bindir}/*
+
+sources:
+- kind: git_repo
+  url: github:uutils/coreutils.git
+  track: '*'
+- kind: cargo
+  url: "crates:"

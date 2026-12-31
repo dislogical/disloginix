@@ -6,11 +6,6 @@ build-depends:
 runtime-depends:
 - freedesktop-sdk.bst:bootstrap/bash.bst # Necessary to override sh correctly
 
-sources:
-- kind: git_repo
-  url: kernel:utils/dash/dash.git
-  track: 'v*'
-
 config:
   install-commands:
     (>):
@@ -20,5 +15,10 @@ config:
 public:
   bst:
     overlap-whitelist:
-      - |
-        %{bindir}/sh
+    - |
+      %{bindir}/sh
+
+sources:
+- kind: git_repo
+  url: kernel:utils/dash/dash.git
+  track: 'v*'
