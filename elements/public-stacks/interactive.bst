@@ -11,3 +11,4 @@ depends:
 
   # Package management
   - components/zerobrew.bst
+  - freedesktop-sdk-extra.bst:components/distrobox.bst
