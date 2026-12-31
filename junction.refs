@@ -1,0 +1,8 @@
+projects:
+  disloginix:
+    freedesktop-sdk.bst:
+    - ref: c5c56bafc5ffd18a979e91622533d0b6bc1b9406
+    freedesktop-sdk-extra.bst:
+    - ref: 23076a8ce59c26c385561a21bd5e4ec06f55253a
+    kde.bst:
+    - ref: 692de9a36c4f4da2d72e5753ed90d047d189a267

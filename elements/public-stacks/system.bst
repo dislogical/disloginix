@@ -1,0 +1,10 @@
+kind: stack
+
+depends:
+  - freedesktop-sdk.bst:public-stacks/runtime-minimal.bst
+  - freedesktop-sdk.bst:components/ca-certificates.bst
+  - freedesktop-sdk.bst:components/systemd.bst
+
+  - components/dash.bst # Shell
+  - components/coreutils.bst
+  - components/findutils.bst
