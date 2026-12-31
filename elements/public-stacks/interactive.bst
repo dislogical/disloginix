@@ -6,5 +6,8 @@ depends:
   # Shell
   - kde.bst:components/zsh.bst
 
+  # Utilities
+  - components/eza.bst
+
   # Package management
   - components/zerobrew.bst
