@@ -5,6 +5,7 @@ depends:
   - freedesktop-sdk.bst:components/ca-certificates.bst
   - freedesktop-sdk.bst:components/systemd.bst
 
+  - components/os-release.bst
   - components/dash.bst # Shell
   - components/coreutils.bst
   - components/findutils.bst
